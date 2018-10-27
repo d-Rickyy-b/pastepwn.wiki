@@ -29,3 +29,7 @@ You can use a template string into which the paste variables will then be insert
 | `${scrape_url}`    | Scraping URL provided by pastebin           | `https://scrape.pastebin.com/api_scrape_item.php?i=0CeaNm8Y` |
 | `${full_url}`      | Normal (public) URL of the paste            | `https://pastebin.com/0CeaNm8Y`                              |
 | `${analyzer_name}` | Name of the analyzer, which matched a paste | WordAnalyzer (Spotify)                                       |
+
+**Example template**: `A new paste uploaded by ${user} has been matched by ${analyzer_name}`
+
+**Example output**: `A new paste uploaded by admin has been matched by WordAnalyzer (Spotify)`
