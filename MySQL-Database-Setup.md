@@ -24,7 +24,7 @@ Please change the used demo password!
 **Attention**: It's NOT recommended to grant access to the database from any IP (`%`). Read more about permissions [here](https://kyup.com/tutorials/create-new-user-grant-permissions-mysql/)
 
 ### What if I don't use docker?
-Great, you are having a local installation of mysql. Go back to the "Using Docker" section and start at 3).
+Great, you are having a local installation of mysql. Login to your mysql server, then go back to the "Using Docker" section and start at 3).
 
 ### Configuring pastepwn
 If you setup a working mysql database, you can now go and setup pastepwn. 
