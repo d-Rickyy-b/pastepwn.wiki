@@ -45,4 +45,4 @@ A thread pool could be implemented here in the future to limit the execution of 
 The ActionHandler checks for new elements in the action queue and executes the actions. Each action gets executed in the single thread of the ActionHandler.
 
 # Architectural scheme
-![Architectural Scheme](https://github.com/d-Rickyy-b/pastepwn/tree/master/documentation/pastepwn-detail-architecture.png)
+![Architectural Scheme](https://raw.githubusercontent.com/d-Rickyy-b/pastepwn/master/documentation/pastepwn-detail-architecture.png)
