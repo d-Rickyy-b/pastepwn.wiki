@@ -15,7 +15,7 @@ You can use a template string into which the paste variables will then be insert
 | `${full_url}`      | Normal (public) URL of the paste            | `https://pastebin.com/0CeaNm8Y`                              |
 | `${analyzer_name}` | Name of the analyzer, which matched a paste | WordAnalyzer (Spotify)                                       |
 
-Note: You can utilize `**kwargs` and pass any variable/content to the templating engine. For example: `TemplatingEngine.fill_template(paste, analyzer_name, template_string, any_var="Custom content")` - with this call you can replace all occurrences of `${any_var}` in the template string with `Custom content`.
+**Note:** You can utilize `**kwargs` and pass any variable/content to the templating engine. For example: `TemplatingEngine.fill_template(paste, analyzer_name, template_string, any_var="Custom content")` - with this call you can replace all occurrences of `${any_var}` in the template string with `Custom content`.
 
 **Example template**: `A new paste uploaded by ${user} has been matched by ${analyzer_name}`
 
